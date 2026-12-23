@@ -157,10 +157,15 @@ ROUND(DIVIDE(COALESCE(COUNTROWS(FILTER(Row_Data, Row_Data[Status]="Closed")), 0)
 Finance-Risk-Analytics/
 │
 ├── Finance Risk Analytics/
-│   └── Data/
-│       ├── Loan_Data_Q1 (Jan–Mar 2024).csv
-│       ├── Loan_Data_Q2 (Apr–Jun 2024).csv
-│       └── Loan_Data_Q3 (Jul–Sep 2024).csv
+│   ├── Data/
+│   │   ├── Loan_Data_Q1 (Jan–Mar 2024).csv
+│   │   ├── Loan_Data_Q2 (Apr–Jun 2024).csv
+│   │   └── Loan_Data_Q3 (Jul–Sep 2024).csv
+│   ├── Output/
+│   │   ├── Finance Risk Analytics - Executive Summary.png
+│   │   ├── Finance Risk Analytics - Loan Details.png
+│   │   └── Finance Risk Analytics - Risk Analysis.png
+│   └── Finance Risk Analytic Project.pbix
 ├── Images/
 │   └── dashboard.png
 ├── Finance Risk Analytic Project.pbix
